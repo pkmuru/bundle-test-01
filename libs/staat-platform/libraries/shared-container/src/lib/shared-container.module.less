@@ -1,7 +1,49 @@
-/*
- * Replace this with your own classes
- *
- * e.g.
- * .container {
- * }
-*/
+.container {
+  padding: 1.5rem;
+  border-radius: 8px;
+  
+  &.default {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+  }
+  
+  &.bordered {
+    background: #ffffff;
+    border: 2px solid #2196F3;
+  }
+  
+  &.elevated {
+    background: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+  }
+}
+
+.title {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #333;
+  font-size: 1.2rem;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 0.5rem;
+}
+
+.content {
+  margin-top: 1rem;
+}
+
+.flex-container {
+  display: flex;
+  align-items: flex-start;
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.grid-container {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
