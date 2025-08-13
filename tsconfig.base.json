@@ -14,7 +14,20 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@ubs-smartnextgen/notifications": [
+        "libs/staat-platform/business-components/notifications/src/index.ts"
+      ],
+      "@ubs-smartnextgen/shared-config": [
+        "libs/staat-platform/libraries/shared-config/src/index.ts"
+      ],
+      "@ubs-smartnextgen/shared-container": [
+        "libs/staat-platform/libraries/shared-container/src/index.ts"
+      ],
+      "@ubs-smartnextgen/shared-ui": [
+        "libs/staat-platform/libraries/shared-ui/src/index.ts"
+      ]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }
