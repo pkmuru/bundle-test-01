@@ -1,0 +1,31 @@
+{
+  "name": "@my-app-store/ui-components",
+  "version": "0.0.1",
+  "description": "A React UI component library",
+  "main": "./index.js",
+  "module": "./index.esm.js",
+  "typings": "./index.d.ts",
+  "sideEffects": false,
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0",
+    "@fluentui/react": "^8.0.0",
+    "@fluentui/react-components": "^9.0.0",
+    "@fluentui/react-icons": "^2.0.0"
+  },
+  "keywords": [
+    "react",
+    "components",
+    "ui",
+    "library"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

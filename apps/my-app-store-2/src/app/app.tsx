@@ -1,13 +1,16 @@
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 import styles from './app.module.less';
 
-import NxWelcome from './nx-welcome';
+import { ComponentShowcase } from '@my-app-store/ui-components';
+import { FluentProvider, webLightTheme } from '@fluentui/react-components';
 
 export function App() {
   return (
-    <div>
-      <NxWelcome title="my-app-store-2" />
-    </div>
+    <FluentProvider theme={webLightTheme}>
+      <div>
+        <ComponentShowcase />
+      </div>
+    </FluentProvider>
   );
 }
 
